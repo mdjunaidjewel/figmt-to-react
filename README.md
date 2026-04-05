@@ -1,16 +1,70 @@
-# React + Vite
+# 🚀 Modern Digital Experience | Web Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-end, responsive, and minimalist web experience built with **React.js** and **Tailwind CSS**. This project showcases modern editorial design principles, bold typography, and smooth interactive components tailored for creative agencies or luxury brands.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
+Check out the live deployment here:  
+🔗 **[https://my-task2026.netlify.app/](https://my-task2026.netlify.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Premium UI/UX:** A sophisticated dark-themed interface with a focus on negative space and visual hierarchy.
+* **Brutalist Typography:** Utilization of oversized, high-contrast headings for a bold brand identity.
+* **Fully Responsive:** Optimized for a seamless experience across mobile, tablet, and desktop devices.
+* **Interactive Components:**
+    * Animated SVG circular "Get In Touch" badge with rotating text.
+    * Grayscale-to-color image transitions on hover.
+    * Smooth hover states for navigation and social interactions.
+* **Performance Focused:** Built with clean, utility-first CSS for lightning-fast load times.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* **Frontend Library:** React.js
+* **Styling:** Tailwind CSS (Utility-first framework)
+* **Icons:** React Icons / Lucide React
+* **Build Tool:** Vite / Create React App
+* **Deployment:** Netlify
+
+---
+
+## 🚀 Getting Started
+
+To run this project on your local machine, follow these steps:
+
+1.  **Clone the Repository:**
+    ```bash
+    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    ```
+
+2.  **Navigate to the Project Directory:**
+    ```bash
+    cd your-repo-name
+    ```
+
+3.  **Install Dependencies:**
+    ```bash
+    npm install
+    ```
+
+4.  **Run the Development Server:**
+    ```bash
+    npm run dev  # (For Vite)
+    # OR
+    npm start    # (For CRA)
+    ```
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/      # Reusable UI components (Navbar, Footer, Hero, etc.)
+├── assets/          # Images and static media files
+├── pages/           # Main page layouts and sections
+├── App.js           # Primary application logic
+└── index.css        # Global Tailwind configuration

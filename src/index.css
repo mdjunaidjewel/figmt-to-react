@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body{
+    font-family: 'Funnel Display', sans-serif;
+    background-color: #f8f8f8;
+}
